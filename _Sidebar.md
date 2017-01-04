@@ -1,2 +1,5 @@
 ### Tutorials
 [Setting up FiveReborn on Debian/Ubuntu](https://github.com/jorjic/fivereborn-docs/wiki/Setting-up-FiveReborn-on-Debian-Ubuntu)
+
+[Retrieving Unix Timestamp](https://github.com/jorjic/fivereborn-docs/wiki/Retrieving-Unix-Timestamp)
+[Using Sprites](https://github.com/jorjic/fivereborn-docs/wiki/Using-Sprites)
