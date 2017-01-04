@@ -1,5 +1,5 @@
 ### Tutorials
-[Setting up FiveReborn Server on Debian/Ubuntu](https://github.com/jorjic/fivereborn-docs/wiki/Setting-up-FiveReborn-on-Debian-Ubuntu)
+[Setting up FiveReborn Server on Debian/Ubuntu](https://github.com/jorjic/fivereborn-docs/wiki/Setting-up-FiveReborn-Server-on-Debian-Ubuntu)
 
 [Retrieving Unix Timestamp](https://github.com/jorjic/fivereborn-docs/wiki/Retrieving-Unix-Timestamp)
 
