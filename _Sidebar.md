@@ -9,3 +9,6 @@
 [Sprite List](https://github.com/jorjic/fivereborn-docs/wiki/Sprite-List)
 
 [External Resources](https://github.com/jorjic/fivereborn-docs/wiki/External-Resources)
+
+### Tools
+[UUIDv4 Generator](https://www.guidgenerator.com/online-guid-generator.aspx)
