@@ -4,3 +4,6 @@
 [Retrieving Unix Timestamp](https://github.com/jorjic/fivereborn-docs/wiki/Retrieving-Unix-Timestamp)
 
 [Using Sprites](https://github.com/jorjic/fivereborn-docs/wiki/Using-Sprites)
+
+### Resources
+[Sprite List](https://github.com/jorjic/fivereborn-docs/wiki/Sprite-List)
