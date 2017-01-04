@@ -69,3 +69,16 @@ Check your Mono version and verify that it is at least version 4.6.
 
     mono --version
     Mono JIT compiler version 4.6.2
+
+### Nobody can connect!
+If you wish to open up your server to non-local players (read: _over the internet_), you will need to apply a NAT exception in your router. More commonly known as **port forwarding**. I won't be covering instructions in this tutorial, because the steps are generally different for each router. Google instructions or find a knowledgable friend and give them this important information:
+
+* The local address of your server. Typically starts with 192.168 or 10. This can be found with the following commands:
+
+        Windows: ipconfig
+
+        Debian/Ubuntu: sudo ifconfig
+
+* Port: 30120 TCP and 30120 UDP. Sometimes you can choose protocol "Both", and just create one entry.
+
+Use an online port-checking tool to verify that the configuration was successful. If an online website verifies that the port is reachable, verify that no firewalls are blocking the server from accessing the internet.
