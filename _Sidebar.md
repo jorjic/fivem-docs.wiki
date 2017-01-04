@@ -7,3 +7,5 @@
 
 ### Resources
 [Sprite List](https://github.com/jorjic/fivereborn-docs/wiki/Sprite-List)
+
+[External Resources](https://github.com/jorjic/fivereborn-docs/wiki/External-Resources)
