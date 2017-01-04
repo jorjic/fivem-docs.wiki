@@ -5,7 +5,7 @@ Once you download a resource you want to add, unzip it and find the folder that 
 
     Example: resources/jscoreboard/__resource.lua
 
-## Add resource to AutoStart
+## Add Resource to AutoStart
 
 Edit citmp-server.yml and add a new line for the resource. It will look similar to below
 
