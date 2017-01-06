@@ -1,5 +1,3 @@
-# Making Rainbow Text
-
 Please stop abusing math.random to create "rainbow" text. Today, I'll be outlining using math.sin to create visually appealing rainbows. For the lazy, I'll post the full example code.
 
 	local function RGBRainbow( frequency )
