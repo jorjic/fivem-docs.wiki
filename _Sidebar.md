@@ -5,6 +5,8 @@
 
 [Retrieving Unix Timestamp](https://github.com/jorjic/fivereborn-docs/wiki/Retrieving-Unix-Timestamp)
 
+[Making Rainbow Text](https://github.com/jorjic/fivereborn-docs/wiki/Making-Rainbow-Text)
+
 [Using Sprites](https://github.com/jorjic/fivereborn-docs/wiki/Using-Sprites)
 
 ### Resources
