@@ -1,3 +1,14 @@
+## Catch All Fixes
+
+* Restart FiveReborn
+* Restart your computer
+* [Verify Game](https://rsg.ms/verify)
+* Re-install FiveReborn
+
+## Server List Not Showing
+
+Disable integrated graphics (typically Intel HD*)
+
 ## Could not load component [...]
 
 Delete the file caches.xml in the FiveReborn directory.
