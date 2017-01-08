@@ -1,4 +1,6 @@
 ### Tutorials
+[Common Troubleshooting](https://github.com/jorjic/fivereborn-docs/wiki/Common-Troubleshooting)
+
 [Setting up FiveReborn Server on Debian/Ubuntu](https://github.com/jorjic/fivereborn-docs/wiki/Setting-up-FiveReborn-Server-on-Debian-slash-Ubuntu)
 
 [Adding Resources to Server](https://github.com/jorjic/fivereborn-docs/wiki/Adding-Resources-to-your-Server)
