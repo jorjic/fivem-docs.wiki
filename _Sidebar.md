@@ -11,6 +11,8 @@
 
 [Using Sprites](https://github.com/jorjic/fivereborn-docs/wiki/Using-Sprites)
 
+[Creating a Ped](https://github.com/jorjic/fivereborn-docs/wiki/Creating-a-Ped)
+
 ### Resources
 [Sprite List](https://github.com/jorjic/fivereborn-docs/wiki/Sprite-List)
 
