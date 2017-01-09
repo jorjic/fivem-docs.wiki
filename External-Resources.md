@@ -8,3 +8,13 @@ A handful of outside resources that might include more accurate information / in
 * [https://wiki.gtanet.work/index.php?title=Main_Page](https://wiki.gtanet.work/index.php?title=Main_Page)
 
 * [https://forum.fivem.net/c/development](https://forum.fivem.net/c/development)
+
+* [http://gtaforums.com/topic/821273-set-ped-movement-clipset/](http://gtaforums.com/topic/821273-set-ped-movement-clipset/)
+
+* [https://www.se7ensins.com/forums/threads/weapon-and-explosion-hashes-list.1045035/](https://www.se7ensins.com/forums/threads/weapon-and-explosion-hashes-list.1045035/)
+
+* [Ambient Voices](http://pastebin.com/FTeAj4yZ)
+
+* [https://gtaxscripting.blogspot.com/2016/04/gta-v-peds-component-and-props.html](https://gtaxscripting.blogspot.com/2016/04/gta-v-peds-component-and-props.html)
+
+* [Moveclips](http://www.ls-multiplayer.com/dev/index.php?section=3)
