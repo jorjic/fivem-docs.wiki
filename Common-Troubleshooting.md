@@ -21,7 +21,7 @@ Modify the file CitizenFX.ini in the FiveReborn directory.
     UpdateChannel=dev
     IVPath=**C:\Program Files\Rockstar Games\Grand Theft Auto V**
 
-Change the bolded text to the directory to your GTAV directory.
+Change the text between ** to the directory to your GTAV directory.
 If the problem persists, re-install GTAV.
 
 ## ROS launcher process failed before [...]
