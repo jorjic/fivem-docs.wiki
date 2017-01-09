@@ -22,7 +22,7 @@
 * s_m_y_ranger_01 : 4 // Ranger
 * s_m_y_uscg_01 : 6 // US Coast Guard
 
-#Groups and Relationships
+#Relationship Groups
 ```
 void SetRelationshipBetweenGroups(Relation relationtype, Hash group1, Hash group2)
 void ClearRelationshipBetweenGroups(Relation relationtype, Hash group1, Hash group2)
