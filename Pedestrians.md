@@ -1,5 +1,5 @@
 #Types
-`int GetPedType(Ped ped)`
+`PedType GetPedType(Ped ped)`
 
 **Ped Types: (ordered by return priority)**
 
