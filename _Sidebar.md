@@ -18,4 +18,6 @@
 
 [Sprite List](https://github.com/jorjic/fivereborn-docs/wiki/Sprite-List)
 
+[Hash List](https://github.com/jorjic/fivereborn-docs/wiki/Hash-Lists)
+
 [External Resources](https://github.com/jorjic/fivereborn-docs/wiki/External-Resources)
