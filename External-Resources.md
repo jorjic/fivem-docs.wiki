@@ -22,3 +22,5 @@ A handful of outside resources that might include more accurate information / in
 * [Moveclips](http://www.ls-multiplayer.com/dev/index.php?section=3)
 
 * [http://www.nextgenupdate.com/forums/gta-5-mods/725735-full-npcs-ped-models-characters-list-case-you-need-p-3.html](http://www.nextgenupdate.com/forums/gta-5-mods/725735-full-npcs-ped-models-characters-list-case-you-need-p-3.html)
+
+* [http://gtaforums.com/topic/808513-changing-ped-clothes-and-attaching-props-to-ped-via-scripts/](http://gtaforums.com/topic/808513-changing-ped-clothes-and-attaching-props-to-ped-via-scripts/)
