@@ -14,6 +14,7 @@ A handful of outside resources that might include more accurate information / in
 * [https://www.se7ensins.com/forums/threads/weapon-and-explosion-hashes-list.1045035/](https://www.se7ensins.com/forums/threads/weapon-and-explosion-hashes-list.1045035/)
 
 * [http://gtaforums.com/topic/743552-gta-v-clothing-hashes](http://gtaforums.com/topic/743552-gta-v-clothing-hashes/)
+
 * [Ambient Voices](http://pastebin.com/FTeAj4yZ)
 
 * [https://gtaxscripting.blogspot.com/2016/04/gta-v-peds-component-and-props.html](https://gtaxscripting.blogspot.com/2016/04/gta-v-peds-component-and-props.html)
