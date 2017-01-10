@@ -88,7 +88,7 @@ Now, we can simply call our new function and use the values to make aestheticall
 
 Here's how it looks:
 
-![Rainbow Example](https://a.pomf.cat/xqmilw.gif)
+![Rainbow Example](https://forum.fivem.net/uploads/default/original/2X/7/75748fdf120dd242935af0e310c0df896d49ad2c.gif)
 
 # Source and Thanks
 Huge thanks to krazydad! [http://krazydad.com/tutorials/makecolors.php](http://krazydad.com/tutorials/makecolors.php)
