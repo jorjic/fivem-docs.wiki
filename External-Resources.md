@@ -20,3 +20,5 @@ A handful of outside resources that might include more accurate information / in
 * [https://gtaxscripting.blogspot.com/2016/04/gta-v-peds-component-and-props.html](https://gtaxscripting.blogspot.com/2016/04/gta-v-peds-component-and-props.html)
 
 * [Moveclips](http://www.ls-multiplayer.com/dev/index.php?section=3)
+
+* [List of Peds](http://pastebin.com/7KqdP3vy)
