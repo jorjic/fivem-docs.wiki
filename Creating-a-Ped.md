@@ -1,4 +1,4 @@
-    function CreatePed()
+    function myCreatePed()
         --Obtain the hash of the model we want
         local Hash = GetHashKey( "s_f_y_cop_01" )
         
