@@ -16,6 +16,8 @@
 ### Resources
 [Ped Models](https://github.com/jorjic/fivereborn-docs/wiki/Ped-Models)
 
+[Ped Types & Relationships](https://github.com/jorjic/fivem-docs/wiki/Ped-Types-&-Relationships)
+
 [Sprite List](https://github.com/jorjic/fivereborn-docs/wiki/Sprite-List)
 
 [Hash List](https://github.com/jorjic/fivereborn-docs/wiki/Hash-Lists)
