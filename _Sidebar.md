@@ -14,7 +14,7 @@
 [Creating a Ped](https://github.com/jorjic/fivereborn-docs/wiki/Creating-a-Ped)
 
 ### Resources
-[Pedestrians](https://github.com/jorjic/fivereborn-docs/wiki/Pedestrians)
+[Ped Models](https://github.com/jorjic/fivereborn-docs/wiki/Ped-Models)
 
 [Sprite List](https://github.com/jorjic/fivereborn-docs/wiki/Sprite-List)
 
